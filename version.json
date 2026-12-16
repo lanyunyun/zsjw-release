@@ -1,0 +1,24 @@
+{
+  "version": "4.5.0",
+  "versionCode": 31,
+  "tag": "v4.5.0",
+  "apkFileName": "zsjw-v4.5.0-release.apk",
+  "sizeBytes": 1359066,
+  "sha256": "37aa4bc91da84ee833cd5f1a4fb05df9267a332c4c5a942df733cf01d77edc80",
+  "publishedAt": "2026-12-16T11:32:16Z",
+  "notes": [
+    "新增在线检查更新（启动静默提醒与设置内手动检查）",
+    "支持国内多线路 CDN 高速下载、SHA-256 完整性校验与应用内一键安装",
+    "全面代码审查修复 30+ 项稳定性与隐私安全隐患",
+    "首次采用正式版 RSA-2048 签名发布，后续升级可直接覆盖不丢数据"
+  ],
+  "downloadPage": "https://lanyunyun.github.io/zsjw-release/",
+  "releasePage": "https://github.com/lanyunyun/zsjw-release/releases/tag/v4.5.0",
+  "downloadUrls": [
+    "https://fastly.jsdelivr.net/gh/lanyunyun/zsjw-release@v4.5.0/apk/zsjw-latest.apk",
+    "https://testingcf.jsdelivr.net/gh/lanyunyun/zsjw-release@v4.5.0/apk/zsjw-latest.apk",
+    "https://gcore.jsdelivr.net/gh/lanyunyun/zsjw-release@v4.5.0/apk/zsjw-latest.apk",
+    "https://gh-proxy.com/https://github.com/lanyunyun/zsjw-release/releases/download/v4.5.0/zsjw-v4.5.0-release.apk",
+    "https://github.com/lanyunyun/zsjw-release/releases/download/v4.5.0/zsjw-v4.5.0-release.apk"
+  ]
+}
